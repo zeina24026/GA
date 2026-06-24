@@ -1,0 +1,40 @@
+{
+  "problem": "TLR",
+  "instance": "instances/sample_instance.json",
+  "best_solution": {
+    "activity_list": [
+      "A2",
+      "A1"
+    ],
+    "resource_priority": [
+      "R1",
+      "R2"
+    ],
+    "schedule": [
+      {
+        "activity": "A1",
+        "start": 0,
+        "finish": 3,
+        "resources": [
+          "R1"
+        ]
+      },
+      {
+        "activity": "A2",
+        "start": 3,
+        "finish": 5,
+        "resources": [
+          "R1"
+        ]
+      }
+    ],
+    "fitness": 5
+  },
+  "config": {
+    "problem": "TLR",
+    "population_size": 20,
+    "generations": 50,
+    "selection_rate": 0.5,
+    "mutation_rate": 0.25
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "problem": "VAD",
+  "instance": "projet_hmsrcpsp\\instances\\MSLIB4\\MSLIB_Set4_1.msrcp",
+  "instance_features": {
+    "num_activities": 32,
+    "num_resources": 4,
+    "num_skills": 4,
+    "num_precedences": 64,
+    "graph_density": 0.12903225806451613,
+    "critical_path_length": 4,
+    "avg_skills_per_resource": 4.0,
+    "avg_flexibility": 3.09375,
+    "avg_skill_rarity": 0.0,
+    "max_skill_rarity": 0.0,
+    "skill_rarity": {
+      "S0": 0.0,
+      "S1": 0.0,
+      "S2": 0.0,
+      "S3": 0.0
+    }
+  },
+  "best_solution": {
+    "activity_list": [
+      "6",
+      "27",
+      "23",
+      "22",
+      "25",
+      "14",
+      "19",
+      "21",
+      "2",
+      "30",
+      "26",
+      "1",
+      "12",
+      "16",
+      "11",
+      "10",
+      "18",
+      "28",
+      "8",
+      "15",
+      "17",
+      "9",
+      "5",
+      "7",
+      "20",
+      "24",
+      "0",
+      "13",
+      "4",
+      "31",
+      "3",
+      "29"
+    ],
+    "resource_priority": [
+      "R1",
+      "R2",
+      "R0",
+      "R3"
+    ],
+    "schedule": [
+      {
+        "activity": "1",
+        "start": 0,
+        "finish": 130,
+        "resources": [
+          "R1",
+          "R2",
+          "R0"
+        ]
+      },
+      {
+        "activity": "0",
+        "start": 130,
+        "finish": 260,
+        "resources": [
+          "R0"
+        ]
+      }
+    ],
+    "fitness": 260
+  },
+  "config": {
+    "problem": "VAD",
+    "population_size": 25,
+    "generations": 50,
+    "selection_rate": 0.5,
+    "mutation_rate": 0.2
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "problem": "TLR",
+  "instance": "instances/MSLIB4/MSLIB_Set4_1.msrcp",
+  "instance_features": {
+    "num_activities": 32,
+    "num_resources": 4,
+    "num_skills": 4,
+    "num_precedences": 64,
+    "graph_density": 0.12903225806451613,
+    "critical_path_length": 4,
+    "avg_skills_per_resource": 4.0,
+    "avg_flexibility": 3.09375,
+    "avg_skill_rarity": 0.0,
+    "max_skill_rarity": 0.0,
+    "skill_rarity": {
+      "S0": 0.0,
+      "S1": 0.0,
+      "S2": 0.0,
+      "S3": 0.0
+    }
+  },
+  "best_solution": {
+    "activity_list": [
+      "20",
+      "12",
+      "17",
+      "2",
+      "15",
+      "11",
+      "19",
+      "28",
+      "8",
+      "21",
+      "5",
+      "23",
+      "18",
+      "22",
+      "7",
+      "30",
+      "31",
+      "0",
+      "25",
+      "3",
+      "4",
+      "14",
+      "16",
+      "10",
+      "1",
+      "9",
+      "13",
+      "26",
+      "6",
+      "24",
+      "27",
+      "29"
+    ],
+    "resource_priority": [
+      "R2",
+      "R3",
+      "R1",
+      "R0"
+    ],
+    "schedule": [
+      {
+        "activity": "0",
+        "start": 0,
+        "finish": 130,
+        "resources": [
+          "R0"
+        ]
+      }
+    ],
+    "fitness": 130
+  },
+  "config": {
+    "problem": "TLR",
+    "population_size": 20,
+    "generations": 50,
+    "selection_rate": 0.5,
+    "mutation_rate": 0.25
+  }
+}
